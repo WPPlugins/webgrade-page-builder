@@ -1,18 +1,20 @@
-=== Webgrade Page Builder ===
+=== Webgrade Page Builder – Drag and Drop Website & Landing Page Builder ===
 Contributors: webgradecouk
-Tags: page builder, drag and drop, landing page, visual editor, frontend editor
+Tags: page builder, website builder, drag and drop, landing page, frontend editor
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.5.11
+Stable tag: 1.5.12
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Build pages by dragging and dropping on the live page, with any theme. Rows, columns and modules, plus full-page layouts for landing pages.
+Drag and drop page builder that edits right on the live page. Build landing pages and whole websites with any theme. No code needed.
 
 == Description ==
 
 Webgrade Page Builder lets you design a page where your visitors will see it. Open a page, click **Edit with Webgrade**, and drag, type and resize right on the page.
+
+Want to try it before installing? Click **Live Preview** at the top of this page: a test site opens in your browser with the editor ready, so you can start from a ready-made landing page or a blank page.
 
 = What you can do =
 
@@ -107,10 +109,14 @@ The icon library uses Font Awesome Free by Fonticons, Inc. (https://fontawesome.
 
 == Upgrade Notice ==
 
-= 1.5.11 =
+= 1.5.12 =
 First version in the WordPress.org plugin directory.
 
 == Changelog ==
+
+= 1.5.12 =
+* Clearer name and description in the plugin directory, and a note about the Live Preview.
+* New: two weeks after you first build a page, administrators see one short request for a review on WordPress.org, on the Dashboard, Plugins or Pages screen only. “Don’t ask again” hides it for good.
 
 = 1.5.11 =
 * Checked with WordPress 7.2.
