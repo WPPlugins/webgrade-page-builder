@@ -1,0 +1,279 @@
+/*!
+ * Webgrade UI 1 — the shared look of every Webgrade admin screen.
+ * Calm, quiet and practical: neutral greys, one accent, plenty of room.
+ * Loaded on Webgrade screens only (body.wgui). Identical in every Webgrade product.
+ */
+body.wgui{--wp-admin-theme-color:#18181b;--wp-admin-theme-color--rgb:24,24,27;--wp-admin-theme-color-darker-10:#3f3f46;--wp-admin-theme-color-darker-20:#52525b;
+	--ui-bg:#f7f7f8;--ui-surface:#fff;--ui-sunk:#f4f4f5;--ui-line:#e7e7ea;--ui-line-2:#d6d6db;
+	--ui-text:#18181b;--ui-text-2:#3f3f46;--ui-muted:#71717a;--ui-faint:#a1a1aa;
+	--ui-accent:#0176d3;--ui-accent-soft:#eaf3fd;--ui-ring:rgba(1,118,211,.22);
+	--ui-ok:#16a34a;--ui-warn:#d97706;--ui-bad:#dc2626;
+	--ui-r:12px;--ui-r-sm:8px;--ui-shadow:0 1px 2px rgba(16,24,40,.04);
+	--ui-font:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+body.wgui #wpcontent,body.wgui #wpbody-content,body.wgui #wpfooter{background:var(--ui-bg)}
+body.wgui #wpbody-content{font-family:var(--ui-font);color:var(--ui-text-2);font-size:13.5px;-webkit-font-smoothing:antialiased}
+body.wgui #wpbody-content .wrap{max-width:1180px;margin:24px auto 64px;padding:0 24px 0 4px;box-sizing:border-box}
+body.wgui #wpfooter{display:none}
+
+/* Type */
+body.wgui .wrap h1,body.wgui .wrap h2,body.wgui .wrap h3{font-family:var(--ui-font);color:var(--ui-text);letter-spacing:-.01em}
+body.wgui .wrap>h1,body.wgui .wrap h1.wp-heading-inline{font-size:22px;font-weight:600;line-height:1.3;padding:0;margin:4px 0 16px}
+body.wgui .wrap h2{font-size:15px;font-weight:600;line-height:1.4;margin:0 0 6px}
+body.wgui .wrap h3{font-size:14px;font-weight:600}
+body.wgui .wrap p{font-size:13.5px;line-height:1.6;color:var(--ui-text-2)}
+body.wgui .wrap p.description,body.wgui .wrap .description{font-size:12.5px;line-height:1.5;color:var(--ui-muted);font-style:normal}
+body.wgui .wrap a{color:var(--ui-accent);text-decoration:none}
+body.wgui .wrap a:hover{text-decoration:underline;text-underline-offset:2px}
+body.wgui .wrap code{background:var(--ui-sunk);border-radius:5px;padding:1px 5px;font-size:12px;color:var(--ui-text)}
+body.wgui .wrap hr{border:0;border-top:1px solid var(--ui-line)}
+body.wgui .wrap .dashicons-before:before,body.wgui .wrap h2 .dashicons{display:none}
+
+/* Buttons */
+body.wgui .wrap .button,body.wgui .wrap .button-secondary,body.wgui .wgui-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:34px;height:auto;padding:0 14px;border:1px solid var(--ui-line-2);border-radius:var(--ui-r-sm);background:var(--ui-surface);color:var(--ui-text);font:500 13px/1 var(--ui-font);box-shadow:var(--ui-shadow);text-decoration:none;transition:background .15s,border-color .15s,box-shadow .15s;vertical-align:middle}
+body.wgui .wrap .button:hover,body.wgui .wgui-btn:hover{background:var(--ui-sunk);border-color:var(--ui-line-2);color:var(--ui-text);text-decoration:none}
+body.wgui .wrap .button:focus,body.wgui .wgui-btn:focus{outline:0;box-shadow:0 0 0 3px var(--ui-ring);border-color:var(--ui-accent)}
+body.wgui .wrap .button-primary,body.wgui .wgui-btn-primary{background:var(--ui-text);border-color:var(--ui-text);color:#fff}
+body.wgui .wrap .button-primary:hover,body.wgui .wrap .button-primary:focus,body.wgui .wgui-btn-primary:hover{background:#3f3f46;border-color:#3f3f46;color:#fff}
+body.wgui .wrap .button-hero,body.wgui .wrap .button.button-large{min-height:40px;padding:0 18px;font-size:14px}
+body.wgui .wrap .button .dashicons{font-size:16px;width:16px;height:16px;line-height:1;margin:0}
+body.wgui .wrap .button-link{color:var(--ui-accent)}
+body.wgui .wrap .button-link-delete,body.wgui .wrap a.submitdelete{color:var(--ui-bad)}
+body.wgui .wrap .page-title-action{min-height:30px;padding:0 12px;border:1px solid var(--ui-line-2);border-radius:var(--ui-r-sm);background:var(--ui-surface);color:var(--ui-text);font:500 12.5px/28px var(--ui-font);top:-2px}
+body.wgui .wrap .page-title-action:hover{background:var(--ui-sunk);color:var(--ui-text)}
+body.wgui .wgui-ghost{display:inline-flex;align-items:center;gap:5px;padding:6px 10px;border-radius:var(--ui-r-sm);color:var(--ui-muted)!important;font:500 13px/1.2 var(--ui-font);text-decoration:none!important}
+body.wgui .wgui-ghost:hover{background:var(--ui-sunk);color:var(--ui-text)!important}
+
+/* Fields */
+body.wgui .wrap input[type=text],body.wgui .wrap input[type=email],body.wgui .wrap input[type=url],body.wgui .wrap input[type=number],body.wgui .wrap input[type=password],body.wgui .wrap input[type=search],body.wgui .wrap input[type=tel],body.wgui .wrap input[type=date],body.wgui .wrap select,body.wgui .wrap textarea{min-height:36px;padding:6px 10px;border:1px solid var(--ui-line-2);border-radius:var(--ui-r-sm);background-color:var(--ui-surface);color:var(--ui-text);font:400 13.5px/1.4 var(--ui-font);box-shadow:none}
+body.wgui .wrap select{padding-right:30px;background-position:right 8px top 55%}
+body.wgui .wrap textarea{padding:9px 10px;line-height:1.5}
+body.wgui .wrap input:focus,body.wgui .wrap select:focus,body.wgui .wrap textarea:focus{border-color:var(--ui-accent);box-shadow:0 0 0 3px var(--ui-ring);outline:0}
+body.wgui .wrap input::placeholder,body.wgui .wrap textarea::placeholder{color:var(--ui-faint)}
+body.wgui .wrap input[type=checkbox],body.wgui .wrap input[type=radio]{border-color:var(--ui-line-2);box-shadow:none}
+body.wgui .wrap input[type=checkbox]:checked,body.wgui .wrap input[type=radio]:checked{border-color:var(--ui-text)}
+body.wgui .wrap input[type=checkbox]:checked::before{filter:grayscale(1) brightness(.2)}
+body.wgui .wrap input[type=radio]:checked::before{background:var(--ui-text)}
+/* On/off settings show as switches */
+body.wgui .wgui-switch input[type=checkbox],body.wgui .wgt-row-checkbox input[type=checkbox],body.wgui .wgsp-row-checkbox input[type=checkbox]{-webkit-appearance:none;appearance:none;position:relative;width:34px;height:20px;min-width:34px;margin:0 10px 0 0;border:0;border-radius:999px;background:var(--ui-line-2);cursor:pointer;transition:background .15s;vertical-align:middle;box-shadow:none}
+body.wgui .wgui-switch input[type=checkbox]::before,body.wgui .wgt-row-checkbox input[type=checkbox]::before,body.wgui .wgsp-row-checkbox input[type=checkbox]::before{content:'';position:absolute;top:2px;left:2px;width:16px;height:16px;margin:0;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.2);transition:transform .15s;filter:none}
+body.wgui .wgui-switch input[type=checkbox]:checked,body.wgui .wgt-row-checkbox input[type=checkbox]:checked,body.wgui .wgsp-row-checkbox input[type=checkbox]:checked{background:var(--ui-text)}
+body.wgui .wgui-switch input[type=checkbox]:checked::before,body.wgui .wgt-row-checkbox input[type=checkbox]:checked::before,body.wgui .wgsp-row-checkbox input[type=checkbox]:checked::before{transform:translateX(14px)}
+body.wgui .wgui-switch input[type=checkbox]:focus-visible,body.wgui .wgt-row-checkbox input[type=checkbox]:focus-visible,body.wgui .wgsp-row-checkbox input[type=checkbox]:focus-visible{box-shadow:0 0 0 3px var(--ui-ring)}
+
+/* Cards and panels */
+body.wgui .wrap .card,body.wgui .wgui-card{max-width:none;margin:0 0 16px;padding:20px 24px;border:1px solid var(--ui-line);border-radius:var(--ui-r);background:var(--ui-surface);box-shadow:var(--ui-shadow)}
+body.wgui .wrap .card h2{margin-top:0}
+body.wgui .wrap .postbox{border:1px solid var(--ui-line);border-radius:var(--ui-r);box-shadow:var(--ui-shadow)}
+body.wgui .wrap .postbox .postbox-header{border-bottom-color:var(--ui-line)}
+
+/* Notices */
+body.wgui .notice,body.wgui div.updated,body.wgui div.error{margin:0 0 16px;padding:10px 14px;border:1px solid var(--ui-line);border-left:3px solid var(--ui-accent);border-radius:var(--ui-r-sm);background:var(--ui-surface);box-shadow:var(--ui-shadow);font-family:var(--ui-font)}
+body.wgui .notice p{margin:.3em 0;font-size:13.5px}
+body.wgui .notice-success,body.wgui div.updated{border-left-color:var(--ui-ok)}
+body.wgui .notice-warning{border-left-color:var(--ui-warn)}
+body.wgui .notice-error,body.wgui div.error{border-left-color:var(--ui-bad)}
+body.wgui #wpbody-content>.notice,body.wgui #wpbody-content>.updated,body.wgui #wpbody-content>.error{max-width:1132px;margin:16px auto 0;box-sizing:border-box}
+
+/* Tables */
+body.wgui .wrap .widefat{border:1px solid var(--ui-line);border-radius:var(--ui-r);background:var(--ui-surface);box-shadow:var(--ui-shadow);border-collapse:separate;border-spacing:0;overflow:hidden}
+body.wgui .wrap .widefat thead th,body.wgui .wrap .widefat thead td,body.wgui .wrap .widefat tfoot th,body.wgui .wrap .widefat tfoot td{background:var(--ui-surface);border-bottom:1px solid var(--ui-line);color:var(--ui-muted);font:500 12px/1.4 var(--ui-font);text-transform:none;padding:10px 12px}
+body.wgui .wrap .widefat tfoot th,body.wgui .wrap .widefat tfoot td{border-top:1px solid var(--ui-line);border-bottom:0}
+body.wgui .wrap .widefat td,body.wgui .wrap .widefat th{padding:12px;font-size:13.5px;color:var(--ui-text-2);border-bottom:1px solid var(--ui-line)}
+body.wgui .wrap .widefat tbody tr:last-child>*{border-bottom:0}
+body.wgui .wrap .striped>tbody>:nth-child(odd),body.wgui .wrap .alternate{background:var(--ui-surface)}
+body.wgui .wrap .widefat tbody tr:hover{background:#fafafa}
+body.wgui .wrap .row-title{color:var(--ui-text);font-weight:600}
+body.wgui .wrap .subsubsub{font-size:13px;color:var(--ui-faint)}
+body.wgui .wrap .subsubsub a{color:var(--ui-muted)}
+body.wgui .wrap .subsubsub a.current{color:var(--ui-text);font-weight:600}
+body.wgui .wrap .tablenav{height:auto;margin:8px 0 12px}
+body.wgui .wrap .search-box input[type=search]{min-height:34px}
+body.wgui .wrap .form-table th{font-weight:500;color:var(--ui-text);padding:18px 10px 18px 0;width:220px}
+body.wgui .wrap .form-table td{padding:14px 10px}
+body.wgui .wrap .form-table tr{border-bottom:1px solid var(--ui-line)}
+
+/* Small bits */
+body.wgui .wgui-dot{display:inline-block;width:7px;height:7px;margin-right:7px;border-radius:50%;background:var(--ui-faint);vertical-align:1px}
+body.wgui .wgui-dot.is-ok{background:var(--ui-ok)}
+body.wgui .wgui-dot.is-warn{background:var(--ui-warn)}
+body.wgui .wgui-dot.is-off{background:var(--ui-line-2)}
+body.wgui .wgui-tag{display:inline-block;padding:2px 8px;border-radius:999px;background:var(--ui-sunk);color:var(--ui-muted);font:500 11.5px/1.5 var(--ui-font)}
+body.wgui .awaiting-mod,body.wgui .update-plugins{background:var(--ui-accent)}
+
+/* ------------------------------------------------------------------
+ * Product screens
+ * ------------------------------------------------------------------ */
+
+/* Shared top bar (Webgrade Trades) */
+body.wgui .wgt-panel{max-width:1180px;margin:0 auto}
+body.wgui .wgt-panel-bar{margin:24px auto 0;padding:0 24px 0 4px;box-sizing:border-box}
+body.wgui .wgt-top{margin:0 0 20px;padding:0;border:0;border-bottom:1px solid var(--ui-line);border-radius:0;background:none;box-shadow:none}
+body.wgui .wgt-top-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 0 12px;border:0;background:none}
+body.wgui .wgt-brand{display:flex;align-items:center;gap:10px}
+body.wgui .wgt-brand-mark{width:24px;height:24px}
+body.wgui .wgt-brand-name{font:600 15px/1.2 var(--ui-font);color:var(--ui-text)}
+body.wgui .wgt-brand-name small{margin-left:4px;font-weight:400;font-size:12px;color:var(--ui-faint)}
+body.wgui .wgt-pill{display:none}
+body.wgui .wgt-top-links{display:flex;gap:4px}
+body.wgui .wgt-nav{display:flex;flex-wrap:wrap;gap:2px;margin:0;padding:0;border:0;background:none}
+body.wgui .wgt-nav a{position:relative;margin:0;padding:9px 12px 11px;border:0;border-radius:0;background:none;color:var(--ui-muted);font:500 13.5px/1.2 var(--ui-font);text-decoration:none}
+body.wgui .wgt-nav a:hover{color:var(--ui-text);text-decoration:none}
+body.wgui .wgt-nav a.is-current{color:var(--ui-text)}
+body.wgui .wgt-nav a.is-current::after{content:'';position:absolute;left:12px;right:12px;bottom:-1px;height:2px;border-radius:2px;background:var(--ui-text)}
+
+/* Settings: side list + pane */
+body.wgui .wgt-layout{gap:28px}
+body.wgui .wgt-side{width:212px;flex:0 0 212px}
+body.wgui .wgt-search{margin:0 0 10px}
+body.wgui .wgt-search input{width:100%;padding-left:12px!important}
+body.wgui .wgt-search .dashicons{display:none}
+body.wgui .wgt-tabs{padding:0;border:0;background:none;box-shadow:none}
+body.wgui .wgt-tabs a,body.wgui .wgt-tabs button{display:flex;align-items:center;gap:0;padding:7px 10px;margin:0 0 1px;border:0;border-radius:var(--ui-r-sm);background:none;color:var(--ui-muted);font:500 13.5px/1.3 var(--ui-font);text-align:left}
+body.wgui .wgt-tabs a:hover,body.wgui .wgt-tabs button:hover{background:rgba(0,0,0,.035);color:var(--ui-text)}
+body.wgui .wgt-tabs .is-current,body.wgui .wgt-tabs [aria-selected=true],body.wgui .wgt-tabs .active{background:#ececee!important;color:var(--ui-text)!important}
+body.wgui .wgt-tabs .dashicons{display:none}
+body.wgui .wgt-main{min-width:0}
+body.wgui .wgt-pane{padding:0;border:1px solid var(--ui-line);border-radius:var(--ui-r);background:var(--ui-surface);box-shadow:var(--ui-shadow)}
+body.wgui .wgt-pane-head{padding:22px 28px 18px;border-bottom:1px solid var(--ui-line)}
+body.wgui .wgt-pane-head h2{display:flex;align-items:center;gap:0;font-size:17px;margin:0}
+body.wgui .wgt-pane-head h2 .dashicons{display:none}
+body.wgui .wgt-pane-head p{margin:6px 0 0;max-width:640px;font-size:13px;color:var(--ui-muted)}
+body.wgui .wgt-rows{padding:4px 28px 12px}
+body.wgui .wgt-row{display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;align-items:start;padding:16px 0;border-bottom:1px solid var(--ui-line)}
+body.wgui .wgt-row:last-child{border-bottom:0}
+body.wgui .wgt-row-label{padding-top:8px;font:500 13.5px/1.4 var(--ui-font);color:var(--ui-text)}
+body.wgui .wgt-row-label label{font-weight:500}
+body.wgui .wgt-row-field input[type=text],body.wgui .wgt-row-field input[type=email],body.wgui .wgt-row-field input[type=url],body.wgui .wgt-row-field select,body.wgui .wgt-row-field textarea{width:100%;max-width:440px}
+body.wgui .wgt-row-field input[type=number]{width:120px}
+body.wgui .wgt-row-field .description{margin:6px 0 0;max-width:520px}
+body.wgui .wgt-row-heading{grid-template-columns:1fr;padding:26px 0 6px;border-bottom:0}
+body.wgui .wgt-row-heading h3,body.wgui .wgt-row-heading .wgt-row-label{padding:0;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--ui-faint)}
+body.wgui .wgt-row-heading .description{margin-top:4px}
+body.wgui .wgt-row-checkbox .wgt-row-field label,body.wgui .wgt-inline-check{display:inline-flex;align-items:center;font-size:13.5px;color:var(--ui-text-2)}
+body.wgui .wgt-savebar{bottom:16px;padding:10px 12px 10px 20px;border:1px solid var(--ui-line);border-radius:var(--ui-r);background:rgba(255,255,255,.92);backdrop-filter:blur(8px);box-shadow:0 8px 24px rgba(16,24,40,.08)}
+body.wgui .wgt-savebar-hint{color:var(--ui-muted);font-size:12.5px}
+body.wgui .wgt-skin-colour{color:var(--ui-muted);font-size:12px}
+body.wgui .wgt-skins{gap:16px}
+body.wgui .wgt-skin{border:1px solid var(--ui-line);border-radius:var(--ui-r);box-shadow:none;overflow:hidden}
+body.wgui .wgt-skin:hover{border-color:var(--ui-line-2)}
+body.wgui .wgt-skin-body{padding:12px 14px}
+body.wgui .wgt-skin-meta{color:var(--ui-muted);font-size:12px}
+
+/* Cards grid (Tools, Help) */
+body.wgui .wgt-cards{gap:16px}
+body.wgui .wgt-card{padding:22px 24px;border:1px solid var(--ui-line);border-radius:var(--ui-r);background:var(--ui-surface);box-shadow:var(--ui-shadow)}
+body.wgui .wgt-card h2{display:block;font-size:15px;margin:0 0 8px}
+body.wgui .wgt-card h2 .dashicons{display:none}
+body.wgui .wgt-card p{color:var(--ui-muted);font-size:13px}
+body.wgui .wgt-card-warn{border-color:#f3d9d9}
+body.wgui .wgt-checks li{padding:10px 0;border-bottom:1px solid var(--ui-line)}
+body.wgui .wgt-checks li .dashicons{transform:scale(.8)}
+body.wgui .wgt-checks li.ok .dashicons{color:var(--ui-ok)}
+body.wgui .wgt-checks li.todo .dashicons{color:var(--ui-warn)}
+body.wgui .wgt-checks li strong{color:var(--ui-text);font-weight:500}
+body.wgui .wgt-checks li span:not(.dashicons){color:var(--ui-muted);font-size:12.5px}
+body.wgui .wgt-sys th{font-weight:400;color:var(--ui-muted);padding:8px 0;border-bottom:1px solid var(--ui-line)}
+body.wgui .wgt-sys td{color:var(--ui-text);padding:8px 0;border-bottom:1px solid var(--ui-line)}
+body.wgui .wgt-steps a,body.wgui .wgt-steps li{color:var(--ui-text-2)}
+body.wgui .wgt-steps a{text-decoration:none}
+body.wgui .wgt-tips li{color:var(--ui-muted);font-size:13px}
+
+/* Font picker */
+body.wgui .wgt-fp-native{position:absolute!important;width:1px!important;height:1px!important;min-height:0!important;padding:0!important;opacity:0;pointer-events:none}
+body.wgui .wgt-fp-btn{display:flex;align-items:center;justify-content:space-between;width:100%;max-width:440px;min-height:40px;padding:0 12px;border:1px solid var(--ui-line-2);border-radius:var(--ui-r-sm);background:var(--ui-surface);color:var(--ui-text);font-size:16px;cursor:pointer;text-align:left}
+body.wgui .wgt-fp-btn:hover{border-color:var(--ui-faint)}
+body.wgui .wgt-fp-btn:focus{outline:0;border-color:var(--ui-accent);box-shadow:0 0 0 3px var(--ui-ring)}
+body.wgui .wgt-fp-caret{width:7px;height:7px;border:solid var(--ui-muted);border-width:0 1.5px 1.5px 0;transform:rotate(45deg) translateY(-2px)}
+body.wgui .wgt-row-field{position:relative}
+body.wgui .wgt-fp-pop{position:absolute;z-index:50;top:46px;left:0;width:100%;max-width:440px;padding:8px;border:1px solid var(--ui-line);border-radius:var(--ui-r);background:var(--ui-surface);box-shadow:0 16px 40px rgba(16,24,40,.14)}
+body.wgui .wgt-fp-pop[hidden]{display:none}
+body.wgui .wgt-fp-q{width:100%;margin:0 0 6px}
+body.wgui .wgt-fp-list{max-height:320px;overflow:auto}
+body.wgui .wgt-fp-group{padding:10px 8px 4px;color:var(--ui-faint);font:600 11px/1.2 var(--ui-font);letter-spacing:.05em;text-transform:uppercase}
+body.wgui .wgt-fp-opt{display:block;width:100%;padding:7px 8px;border:0;border-radius:6px;background:none;color:var(--ui-text);font-size:17px;line-height:1.3;text-align:left;cursor:pointer}
+body.wgui .wgt-fp-opt:hover{background:var(--ui-sunk)}
+body.wgui .wgt-fp-opt.is-on{background:var(--ui-accent-soft);color:var(--ui-accent)}
+body.wgui .wgt-fp-none{margin:8px;color:var(--ui-muted)}
+body.wgui .wgt-font-preview{margin:10px 0 0;padding:14px 16px;border-radius:var(--ui-r-sm);background:var(--ui-sunk);color:var(--ui-text);font-size:20px;max-width:440px;box-sizing:border-box}
+
+/* Webgrade Speed */
+body.wgui .wgsp-title,body.wgui .wgsp-headline{font:600 22px/1.3 var(--ui-font);color:var(--ui-text)}
+body.wgui .wgsp-title img{width:24px;height:24px}
+body.wgui .wgsp-layout{gap:28px}
+body.wgui .wgsp-tabs{padding:0;border:0;background:none;box-shadow:none}
+body.wgui .wgsp-tabs a{padding:7px 10px;border-radius:var(--ui-r-sm);color:var(--ui-muted);font:500 13.5px/1.3 var(--ui-font);background:none}
+body.wgui .wgsp-tabs a:hover{background:rgba(0,0,0,.035);color:var(--ui-text)}
+body.wgui .wgsp-tabs a.is-current,body.wgui .wgsp-tabs a.current,body.wgui .wgsp-tabs a[aria-current]{background:#ececee;color:var(--ui-text)}
+body.wgui .wgsp-tabs .dashicons{display:none}
+body.wgui .wgsp-card,body.wgui .wgsp-panel{padding:22px 24px;border:1px solid var(--ui-line);border-radius:var(--ui-r);background:var(--ui-surface);box-shadow:var(--ui-shadow)}
+body.wgui .wgsp-cards{gap:16px}
+body.wgui .wgsp-k,body.wgui .wgsp-label{color:var(--ui-muted);font:500 12px/1.4 var(--ui-font);letter-spacing:0;text-transform:none}
+body.wgui .wgsp-v,body.wgui .wgsp-state{font:600 24px/1.25 var(--ui-font);color:var(--ui-text);letter-spacing:-.01em}
+body.wgui .wgsp-s{color:var(--ui-muted);font-size:12.5px}
+body.wgui .wgsp-panel-head h2{font-size:15px}
+body.wgui .wgsp-bar-track{height:6px;border-radius:6px;background:var(--ui-sunk)}
+body.wgui .wgsp-bar-fill{border-radius:6px;background:var(--ui-faint)}
+body.wgui .wgsp-row{display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;padding:16px 0;border-bottom:1px solid var(--ui-line)}
+body.wgui .wgsp-badge,body.wgui .wgsp-pro-tag{padding:2px 8px;border-radius:999px;background:var(--ui-sunk);color:var(--ui-muted);font:500 11px/1.5 var(--ui-font)}
+body.wgui .wgsp-intro{color:var(--ui-muted)}
+
+/* Webgrade Store */
+body.wgui .wgs-wrap{max-width:none}
+body.wgui .wgs-panel{padding:22px 24px;border:1px solid var(--ui-line);border-radius:var(--ui-r);background:var(--ui-surface);box-shadow:var(--ui-shadow)}
+body.wgui .wgs-panel-h{font-size:15px;font-weight:600;color:var(--ui-text)}
+body.wgui .wgs-kpis{gap:16px}
+body.wgui .wgs-kpi{padding:18px 20px;border:1px solid var(--ui-line);border-radius:var(--ui-r);background:var(--ui-surface);box-shadow:var(--ui-shadow)}
+body.wgui .wgs-muted,body.wgui .wgs-small,body.wgui .wgs-help{color:var(--ui-muted)}
+body.wgui .wgs-pill{border-radius:999px;background:var(--ui-sunk);color:var(--ui-text-2);font-weight:500}
+
+@media (max-width:960px){
+	body.wgui .wgt-row,body.wgui .wgsp-row{grid-template-columns:1fr;gap:8px}
+	body.wgui .wgt-row-label{padding-top:0}
+	body.wgui #wpbody-content .wrap{padding:0 12px 0 0}
+}
+
+/* Page layout helpers (used by the simpler screens) */
+body.wgui .wrap h1 img,body.wgui .wgsp-title img{display:none}
+body.wgui .wgui-lead{margin:-8px 0 20px;color:var(--ui-muted)!important;font-size:14px!important}
+body.wgui .wgui-settings{padding:0 24px}
+body.wgui .wgui-set{display:grid;grid-template-columns:260px minmax(0,1fr);gap:24px;align-items:start;padding:20px 0;border-bottom:1px solid var(--ui-line)}
+body.wgui .wgui-set-l{font:500 13.5px/1.4 var(--ui-font);color:var(--ui-text)}
+body.wgui .wgui-set-l span{display:block;margin-top:3px;font-weight:400;font-size:12.5px;line-height:1.5;color:var(--ui-muted)}
+body.wgui .wgui-set-r{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+body.wgui .wgui-line{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;max-width:420px}
+body.wgui .wgui-line strong{font-weight:500;color:var(--ui-text);margin-right:6px}
+body.wgui .wgui-choices{display:flex;flex-direction:column;gap:8px;margin:4px 0 0;padding:0;border:0}
+body.wgui .wgui-choices label{display:flex;align-items:center;gap:8px;font-size:13.5px}
+body.wgui .wgui-pills{flex-direction:row;flex-wrap:wrap;gap:8px}
+body.wgui .wgui-pills label{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--ui-line-2);border-radius:999px;background:var(--ui-surface);font-size:13px;cursor:pointer}
+body.wgui .wgui-pills label:has(input:checked){border-color:var(--ui-text);background:var(--ui-sunk);color:var(--ui-text)}
+body.wgui .wgui-pills input[type=checkbox]{margin:0}
+body.wgui .wgui-switch{display:inline-flex;align-items:center;font-size:13.5px;cursor:pointer}
+body.wgui .wgui-foot{display:flex;justify-content:flex-end;padding:16px 0}
+body.wgui .wgui-foot .submit{margin:0;padding:0}
+body.wgui .wgui-upsell{display:flex;align-items:center;justify-content:space-between;gap:20px;border-left:1px solid var(--ui-line)!important}
+body.wgui .wgui-upsell h2{margin:0 0 2px!important}
+body.wgui .wgui-upsell p{margin:0!important;color:var(--ui-muted)}
+body.wgui .wrap input[type=checkbox]:checked{background:var(--ui-text);border-color:var(--ui-text)}
+body.wgui .wrap input[type=checkbox]:checked::before{filter:none;content:url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2020%2020%27%3E%3Cpath%20d%3D%27M14.83%204.89l1.34.94-5.81%208.38H9.02L5.78%209.67l1.34-1.25%202.57%202.4z%27%20fill%3D%27%23ffffff%27%2F%3E%3C%2Fsvg%3E")}
+body.wgui .wgui-switch input[type=checkbox]:checked::before,body.wgui .wgt-row-checkbox input[type=checkbox]:checked::before,body.wgui .wgsp-row-checkbox input[type=checkbox]:checked::before{content:''}
+body.wgui .wgt-search{padding:0;border:0;background:none;box-shadow:none}
+body.wgui .wgt-search input{margin:0}
+@media (max-width:960px){body.wgui .wgui-set{grid-template-columns:1fr;gap:10px}}
+html:has(body.wgui),body.wgui,body.wgui #wpwrap{background:var(--ui-bg)}
+body.wgui .wrap input[type=file]{font:400 13px var(--ui-font);color:var(--ui-muted)}
+body.wgui .wrap input[type=file]::file-selector-button{margin-right:10px;padding:7px 12px;border:1px solid var(--ui-line-2);border-radius:var(--ui-r-sm);background:var(--ui-surface);color:var(--ui-text);font:500 13px var(--ui-font);cursor:pointer}
+body.wgui .wgt-row{padding:14px 0}
+
+/* Saving feedback */
+body.wgui .wgui-busy{pointer-events:none;opacity:.85;cursor:progress}
+body.wgui input.wgui-busy{padding-left:34px!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 2a6 6 0 1 0 6 6' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'%3E%3CanimateTransform attributeName='transform' type='rotate' from='0 8 8' to='360 8 8' dur='.7s' repeatCount='indefinite'/%3E%3C/path%3E%3C/svg%3E")!important;background-repeat:no-repeat!important;background-position:12px 50%!important;background-size:14px 14px!important}
+body.wgui input.button:not(.button-primary).wgui-busy{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 2a6 6 0 1 0 6 6' fill='none' stroke='%2318181b' stroke-width='2' stroke-linecap='round'%3E%3CanimateTransform attributeName='transform' type='rotate' from='0 8 8' to='360 8 8' dur='.7s' repeatCount='indefinite'/%3E%3C/path%3E%3C/svg%3E")!important}
+body.wgui .wgui-spin{display:inline-block;width:13px;height:13px;margin:0 8px -2px 0;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:wgui-spin .7s linear infinite}
+@keyframes wgui-spin{to{transform:rotate(360deg)}}
+.wgui-toast{position:fixed;right:24px;top:48px;z-index:100000;display:flex;align-items:center;gap:10px;max-width:420px;padding:12px 16px;border-radius:10px;background:#18181b;color:#fff;font:500 13.5px/1.4 var(--ui-font,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif);box-shadow:0 12px 32px rgba(0,0,0,.22);opacity:0;transform:translateY(-8px);transition:opacity .25s,transform .25s}
+.wgui-toast.is-in{opacity:1;transform:none}
+.wgui-toast-ic{display:inline-flex;align-items:center;justify-content:center;flex:0 0 20px;height:20px;border-radius:50%;background:#16a34a;color:#fff;font-size:12px;font-weight:700}
+.wgui-toast.is-bad .wgui-toast-ic{background:#dc2626}
+@media (prefers-reduced-motion:reduce){.wgui-spin{animation:none}.wgui-toast{transition:none}}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 10 333 332">
+<defs><linearGradient id="wg-g" x1="8" y1="0" x2="341" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1b1a20"/><stop offset=".5" stop-color="#7c111c"/><stop offset="1" stop-color="#ec0623"/></linearGradient>
+<mask id="wg-m"><rect x="0" y="0" width="360" height="360" fill="#fff"/><path d="M-6 259 C 40 211, 98 167, 183 138 C 152 169, 121 211, 103 252 C 92 277, 86 302, 82 345 L -10 360 Z" fill="#000"/></mask></defs>
+<circle cx="174.5" cy="175.5" r="166" fill="url(#wg-g)" mask="url(#wg-m)"/>
+<path d="M272.0 136.0 Q210.1 131.9 203.4 128.0 Q198.1 125.8 225.0 95.0 Q194.2 121.9 192.0 116.6 Q188.1 109.9 184.0 48.0 Q179.9 109.9 176.0 116.6 Q173.8 121.9 143.0 95.0 Q169.9 125.8 164.6 128.0 Q160.0 132.2 103.0 136.0 Q160.0 139.8 164.6 144.0 Q170.4 145.9 144.4 175.6 Q174.1 149.6 176.0 155.4 Q180.2 159.7 184.0 216.0 Q187.8 159.7 192.0 155.4 Q193.9 149.6 223.6 175.6 Q197.6 145.9 203.4 144.0 Q210.1 140.1 272.0 136.0Z" fill="#fff"/></svg>
